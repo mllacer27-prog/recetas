@@ -14,7 +14,7 @@ const recetas = [
   },
   {
     id: 2,
-    nombre: "Ensalada de quinoa",
+    nombre: "Ensalada de quinoasss",
     ingredientes: ["quinoa", "tomate", "aguacate", "pepino", "limón"],
     tiempoMinutos: 20,
   },
